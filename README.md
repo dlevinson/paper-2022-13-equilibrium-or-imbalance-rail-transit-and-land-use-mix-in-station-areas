@@ -3,7 +3,7 @@
 Record ID: `paper-2022-13`  
 Type: Journal article  
 Authors: Wang, Lu, Levinson  
-Publication: Transportation 50(6):2403–2421 (Aug 2022)
+Publication: Transportation 50(6):2403–2421 (December 2023, first published online 8 August 2022)
 
 Publisher DOI: https://doi.org/10.1007/s11116-022-10314-8
 
